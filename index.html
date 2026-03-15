@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Weather App</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <form id="form">
+        <label>
+          Location
+          <input
+            name="location"
+            type="text"
+            id="location"
+            placeholder="Enter city"
+            required
+          />
+        </label>
+
+        <label>
+          Unit
+          <select name="unit" id="unit">
+            <option value="metric">Celsius</option>
+            <option value="us">Fahrenheit</option>
+          </select>
+        </label>
+
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="loading" class="hidden">Loading weather...</div>
+
+      <div id="content">
+        <p id="address"></p>
+        <p id="date"></p>
+        <p id="temp"></p>
+        <p id="feelsLike"></p>
+        <p id="conditions"></p>
+        <p id="windSpeed"></p>
+        <p id="sunrise"></p>
+        <p id="sunset"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
